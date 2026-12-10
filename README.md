@@ -1,7 +1,7 @@
 # Profile
 # AI & Tech Associate
 
-> **AI-Powered Engineer** | Python · ML/AI Workflows · Battery Energy Domain  
+> **AI-Powered Engineer** | Python · ML/AI Workflows · Simulation Domain  
 > 📧 yoojinhanai@gmail.com · 📞 +82 010-3116-5851 · 🔗 [linkedin.com/in/yoojinai](http://www.linkedin.com/in/yoojinai/)
 
 ---
