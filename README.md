@@ -58,7 +58,9 @@ Proven ability to bridge technical and business domains, having collaborated wit
 
 ---
 
-## 🔬 Key Projects
+## 🔬 Projects
+
+*Most projects are confidential - excluded from the list*
 
 ### Cathode Particle Database for AI Battery Simulator
 **KETI · Yonsei Univ · Korea Univ · Altair Engineering** | *2023–2024*
