@@ -21,7 +21,7 @@ Proven ability to bridge technical and business domains, having collaborated wit
 | **Programming** | Python |
 | **AI / ML** | RomAI (Reduced Order Model AI) · LLM tools (Claude, Copilot, ChatGPT) · Predictive Modelling |
 | **Data** | Data Analysis · Visualisation · Pipeline Automation · API Integration |
-| **Domain** | Battery Energy Storage (BESS) · Particle/Electrode Simulation (DEM) · Manufacturing Optimisation |
+| **Domain** | Fluid Simulation (CFD) · Particle Simulation (DEM) · Computational Chemistry · Manufacturing Optimisation |
 | **Languages** | Korean (Native) · English (Business) |
 
 ---
@@ -35,6 +35,7 @@ Proven ability to bridge technical and business domains, having collaborated wit
 - Propose **Python API–based automation** and **Machine Learning for Physical AI prediction** to reduce computing cost
 - Optimise **Design of Experiments (DoE)** frameworks for data-efficient experimentation
 - Bridge engineering and business strategy in client-facing communication
+- Presented industrial computational chemistry case studies at **KIChE Autumn Conference 2026**
 
 ### CAE Engineer — AI-Powered Simulation Specialist
 **Altair Engineering (now part of Siemens)** | *Nov 2023 – Present*
@@ -87,6 +88,9 @@ Presenter: *"EDEM × RomAI: Industrial Particle Analysis Applications in Manufac
 (Korean: 대한기계학회 CAE 및 응용역학부문 2025년도 춘계학술대회)
 - [Info](https://drive.google.com/file/d/1Kc1fyPeFNeN8NUiudfxCHB2C5tTrBmnY/view?usp=drive_link) · [Abstract](https://drive.google.com/file/d/1vQzTFI_QC3rIahHIryOnXqaixNS14Wls/view?usp=sharing)
 
+**KIChE Fall Meeting and International Symposium 2026**
+Poster Presenter: *"Simulation of Polymer Material Properties Using Dissipative Particle Dynamics"*
+(Korean : 대한화학공학회 2026년도 가을총회 및 국제학술대회 ) 
 ---
 
-*Last updated: May 2026*
+*Last updated: Nov 2026*
