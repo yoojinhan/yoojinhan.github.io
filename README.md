@@ -91,6 +91,7 @@ Presenter: *"EDEM × RomAI: Industrial Particle Analysis Applications in Manufac
 **KIChE Fall Meeting and International Symposium 2026**
 Poster Presenter: *"Simulation of Polymer Material Properties Using Dissipative Particle Dynamics"*
 (Korean : 대한화학공학회 2026년도 가을총회 및 국제학술대회 ) 
+
 ---
 
 *Last updated: Nov 2026*
