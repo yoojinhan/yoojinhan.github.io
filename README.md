@@ -66,7 +66,6 @@ Proven ability to bridge technical and business domains, having collaborated wit
 **KETI · Yonsei Univ · Korea Univ · Altair Engineering** | *2023–2024*
 
 - Contributed simulation data to a national consortium building an AI-powered electrode development simulator
-- Directly relevant to **BESS cell design optimisation** and data-driven energy storage R&D
 - [Project Overview](https://drive.google.com/file/d/1if7ffKMYKGHm1APK3-u7Z333FLOLL77n/view?usp=sharing) · [AI Simulator Results](https://drive.google.com/file/d/1a08-Ihv__oHMeoyfstYzy3iWHaKRV_34/view?usp=sharing)
 
 ### Gum Coating Process Optimisation
