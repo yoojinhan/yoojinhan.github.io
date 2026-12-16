@@ -20,7 +20,6 @@ Proven ability to bridge technical and business domains, having collaborated wit
 |---|---|
 | **Programming** | Python |
 | **AI / ML** | RomAI (Reduced Order Model AI) · LLM tools (Claude, Copilot, ChatGPT) · Predictive Modelling |
-| **Data** | Data Analysis · Visualisation · Pipeline Automation · API Integration |
 | **Domain** | Fluid Simulation (CFD) · Particle Simulation (DEM) · Computational Chemistry · Manufacturing Optimisation |
 | **Languages** | Korean (Native) · English (Business : IELTS 7.5) |
 
