@@ -46,15 +46,15 @@ Proven ability to bridge technical and business domains, having collaborated wit
 - Contributed to national **cathode particle database for AI Simulator** (KETI consortium, 2023–2024)
 - Presented industrial DEM×RomAI case studies at **KSME CAE Spring Conference 2025**
 
-### Marketing Intern
-**GSK Korea** | *Jul 2021 – Jan 2022*
-
-- Managed inventory data, advertising analytics, and prescription data in a regulated commercial environment
-
 ### Research Intern — Biochemistry
 **Nanobiochemistry Lab, Chung-Ang University** | *Jul 2022 – Jan 2023*
 
 - Analysed and visualised experimental datasets (ELISA, HPLC, SDS-PAGE) using OriginLab and Excel
+
+### Marketing Intern
+**GSK Korea** | *Jul 2021 – Jan 2022*
+
+- Managed inventory data, advertising analytics, and prescription data in a regulated commercial environment
 
 ---
 
