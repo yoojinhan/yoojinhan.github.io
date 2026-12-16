@@ -27,7 +27,7 @@ Proven ability to bridge technical and business domains, having collaborated wit
 
 ## 💼 Experience
 
-### Presales Consultant — AI & Digital Industries
+### Presales Consultant — CFD & Multiphysics
 **Siemens Digital Industries Software** | *2025 – Present*
 
 - Design demo packages integrating simulation, data science, and **AI tools** for industrial clients
